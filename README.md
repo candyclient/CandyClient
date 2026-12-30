@@ -2,7 +2,7 @@
 
 **Candy Client** is a lightweight Minecraft client focused on smooth, responsive gameplay. It’s designed to keep things simple while helping you get the most out of your setup.
 
-🌐 **Website:** [candyclient.lol](https://candyclient.lol)
+🌐 **Website:** [candyclient.fun](https://candyclient.fun)
 
 ## Features
 
@@ -24,7 +24,7 @@ Add genuine benchmark screenshots below when you have them. For a useful compari
 
 ## Getting Started
 
-Visit [candyclient.lol](https://candyclient.lol) for the latest download and installation instructions. Always download Candy Client from the official website.
+Visit [candyclient.fun](https://candyclient.fun) for the latest download and installation instructions. Always download Candy Client from the official website.
 
 ## Compatibility
 
@@ -34,9 +34,9 @@ Check the website for currently supported Minecraft versions and system requirem
 
 Join the Candy Client Discord for announcements, support, and community discussion:
 
-[Join the Candy Client Discord](YOUR_DISCORD_INVITE_LINK)
+[Join the Candy Client Discord](https://discord.gg/a3CaUNcWj7)
 
-For help, bug reports, or questions, you can also use the support options listed at [candyclient.lol](https://candyclient.lol).
+For help, bug reports, or questions, you can also use the support options listed at [candyclient.fun](https://candyclient.fun).
 
 ## Important Notes
 
